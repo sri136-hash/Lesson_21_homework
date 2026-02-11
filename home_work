@@ -1,0 +1,24 @@
+a=int(input("Enter a number the first number from your list:"))
+b=int(input("Enter a number the last number from your list:"))
+c=0
+squarenos=[]
+
+def square_numbers(a,b):
+    for c in range(a,b+1):
+        answer=c**2
+        squarenos.append(answer)
+       
+square_numbers(a,b)  
+print(squarenos)  
+even=[]
+odd=[]
+for i in range(len(squarenos)):
+    if squarenos[i] % 2 == 0:
+        even.append(squarenos[i])
+    else:
+        odd.append(squarenos[i])
+      
+print("\nEven numbers")
+print(even)
+print("\nOdd numbers")
+print(odd)
